@@ -1,0 +1,12 @@
+# LoanIntelligence – tested with Python 3.11
+pandas>=2.2
+numpy>=1.26
+# PassiveAggressiveClassifier is deprecated in 1.8 and removed in 1.10 – pin below 1.10
+scikit-learn>=1.5,<1.10
+xgboost>=2.0
+streamlit>=1.50  # uses width="stretch" and keyed containers
+plotly>=5.20
+matplotlib>=3.8  # required by SHAP; all dashboard charts use Plotly
+shap>=0.45
+joblib>=1.3
+pytest>=8.0

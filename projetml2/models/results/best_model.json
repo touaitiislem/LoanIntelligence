@@ -1,0 +1,61 @@
+{
+  "config_id": "cleaned__logistic_regression",
+  "algorithm": "logistic_regression",
+  "algorithm_name": "Logistic Regression",
+  "dataset_version": "cleaned",
+  "probability_kind": "probability",
+  "selection_metric": "macro_f1",
+  "stability_weight": 0.5,
+  "reasons": [
+    "Highest stability-adjusted cross-validated Macro F1: 0.702 \u00b1 0.045 (score 0.680 with \u03bb = 0.5).",
+    "Selection uses 5-fold \u00d7 3 repeated cross-validation on the training split \u2013 the test set is never used to choose the model.",
+    "Held-out test: Macro F1 0.750, ROC-AUC 0.868, false approval rate 0.237, false rejection rate 0.224.",
+    "Runner-up: Random Forest (B \u00b7 Cleaned + engineered) at 0.678 \u2013 a gap of 0.002. This gap is smaller than one CV standard deviation, so the two are statistically close."
+  ],
+  "test_metrics": {
+    "accuracy": 0.7723577235772358,
+    "precision": 0.88,
+    "recall": 0.7764705882352941,
+    "f1": 0.825,
+    "macro_f1": 0.7497093023255814,
+    "balanced_accuracy": 0.7698142414860681,
+    "specificity": 0.7631578947368421,
+    "false_approval_rate": 0.23684210526315788,
+    "false_rejection_rate": 0.2235294117647059,
+    "tn": 29,
+    "fp": 9,
+    "fn": 19,
+    "tp": 66,
+    "roc_auc": 0.8678018575851394,
+    "log_loss": 0.4594203077713472,
+    "brier": 0.1459089363924632,
+    "train_time": 0.15209209999966333,
+    "predict_time_ms_per_row": 0.7517626016279547
+  },
+  "cv_mean": {
+    "accuracy": 0.7507936507936507,
+    "precision": 0.8111148177257824,
+    "recall": 0.8347673397717297,
+    "f1": 0.8203914749468489,
+    "macro_f1": 0.7024512221862452,
+    "balanced_accuracy": 0.7008245301009186,
+    "roc_auc": 0.7744115129601833
+  },
+  "cv_std": {
+    "accuracy": 0.04103231311303351,
+    "precision": 0.0404378575630808,
+    "recall": 0.07105732020977654,
+    "f1": 0.03430396109510937,
+    "macro_f1": 0.04527147775257188,
+    "balanced_accuracy": 0.04893156198434467,
+    "roc_auc": 0.04965019336383328
+  },
+  "hyperparameters": {
+    "C": 1.0,
+    "l1_ratio": 0.0,
+    "max_iter": 2000,
+    "balance_classes": true
+  },
+  "benchmark_run_id": "benchmark-20261206-013847-3fe0",
+  "model_path": "C:\\Users\\user\\Documents\\projetml2\\models\\saved_models\\best_model.joblib"
+}
